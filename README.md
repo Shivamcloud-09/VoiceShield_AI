@@ -125,8 +125,8 @@ Before escalation, the user is informed:
 ## Setup & Installation
 
 ```bash
-git clone https://github.com/garv0716/VoiceShield-AI
-cd VoiceShield-AI
+git clone https://github.com/Shivamcloud-09/VoiceShield_AI.git
+cd VoiceShield_AI
 npm install
 npm run dev
 ```
